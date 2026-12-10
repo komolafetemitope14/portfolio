@@ -1,10 +1,58 @@
-
 import { motion } from "motion/react";
 
 const projects = [
   {
+    title: "ConnectBridge",
+    subtitle:
+      "Secure Enterprise Middleware and API Integration Platform",
+    category:
+      "ENTERPRISE MIDDLEWARE · DEVOPS · DEVSECOPS · PLATFORM ENGINEERING",
+    description:
+      "Cloud-native enterprise middleware and API integration platform designed to securely connect distributed applications through Java microservices, centralized authentication, API management and asynchronous messaging. The project integrates Kubernetes orchestration, infrastructure automation, continuous integration, security assessment and centralized observability within a local engineering environment.",
+    highlights: [
+      "94 passing Java regression tests",
+      "129 passing Python verification tests",
+      "7 validated Helm deployment profiles",
+      "104 validated Kubernetes resources",
+      "Automated infrastructure and security verification",
+      "Centralized monitoring and logging",
+    ],
+    technologies: [
+      "Java 21",
+      "Spring Boot",
+      "Apache Camel",
+      "RabbitMQ",
+      "Keycloak",
+      "Kong",
+      "PostgreSQL",
+      "Docker",
+      "Docker Compose",
+      "Kubernetes",
+      "kind",
+      "Terraform",
+      "Ansible",
+      "Helm",
+      "Trivy",
+      "Prometheus",
+      "Grafana Loki",
+      "Grafana Alloy",
+      "Grafana",
+      "GitHub Actions",
+      "Python",
+      "Bash",
+      "Linux",
+    ],
+    image:
+      "projects/connectbridge/connectbridge-architecture.png",
+    note:
+      "Technical documentation, security remediation and further release verification procedures are available in the GitHub repository.",
+    github:
+      "https://github.com/komolafetemitope14/connectbridge",
+  },
+  {
     title: "AI Cluster Reliability Lab",
-    category: "AI INFRASTRUCTURE · SRE · HPC · OBSERVABILITY",
+    category:
+      "AI INFRASTRUCTURE · SRE · HPC · OBSERVABILITY",
     description:
       "Hands-on AI infrastructure reliability engineering lab covering Kubernetes cluster troubleshooting, Slurm/HPC workload scheduling, Prometheus and Grafana monitoring, Python and Bash diagnostic automation, and simulated incident response across 15 technical labs.",
     technologies: [
@@ -23,7 +71,8 @@ const projects = [
   },
   {
     title: "IncidentFlow",
-    category: "INFRASTRUCTURE · SRE · DEVOPS · OBSERVABILITY",
+    category:
+      "INFRASTRUCTURE · SRE · DEVOPS · OBSERVABILITY",
     description:
       "Containerized incident management application demonstrating infrastructure reliability, REST API development, PostgreSQL persistence, automated testing, continuous integration and application observability. Validated with 18 passing automated tests and a four-service Docker Compose environment.",
     technologies: [
@@ -43,7 +92,8 @@ const projects = [
   },
   {
     title: "OpsPilot MCP",
-    category: "MCP · INFRASTRUCTURE · AI · SECURITY",
+    category:
+      "MCP · INFRASTRUCTURE · AI · SECURITY",
     description:
       "Secure Model Context Protocol server for AI-assisted infrastructure observability and diagnostics across PostgreSQL, Docker and Kubernetes, with deterministic diagnostics, least-privilege access, secret redaction and audit logging.",
     technologies: [
@@ -55,40 +105,6 @@ const projects = [
     ],
     github:
       "https://github.com/komolafetemitope14/opspilot-mcp",
-  },
-  {
-    title: "ConnectBridge",
-    subtitle:
-      "Secure Enterprise Middleware and API Integration Platform",
-    category:
-      "ENTERPRISE MIDDLEWARE · DEVOPS · SECURITY · API INTEGRATION",
-    status: "Deployment in Progress",
-    description:
-      "Enterprise middleware and API integration platform under development, designed to securely connect distributed applications through API management, identity and access management, message transformation and asynchronous messaging. The planned architecture includes automated infrastructure provisioning, container security, Kubernetes deployment and centralized observability in a fully local environment.",
-    technologyLabel: "Planned technology stack",
-    technologies: [
-      "Java",
-      "Spring Boot",
-      "Apache Camel",
-      "RabbitMQ",
-      "Keycloak",
-      "Kong",
-      "PostgreSQL",
-      "Docker",
-      "Docker Compose",
-      "Kubernetes",
-      "Kind",
-      "Terraform",
-      "Ansible",
-      "Helm",
-      "Trivy",
-      "Grafana Loki",
-      "Grafana Alloy",
-      "Grafana",
-      "GitHub Actions",
-    ],
-    github:
-      "https://github.com/komolafetemitope14/connectbridge",
   },
   {
     title: "Full-Stack Todo App",
@@ -156,7 +172,8 @@ const projects = [
   },
   {
     title: "Universal Mail AI",
-    category: "AI · FULL STACK · EMAIL AUTOMATION",
+    category:
+      "AI · FULL STACK · EMAIL AUTOMATION",
     description:
       "AI-first email client designed around a unified inbox, extensible email provider adapters, intelligent email summarization, smart reply generation and inbox prioritization using a modular application architecture.",
     technologies: [
@@ -235,41 +252,11 @@ function Projects() {
                     fontSize: "0.95rem",
                     fontWeight: 500,
                     lineHeight: 1.5,
-                    marginBottom: "12px",
+                    marginBottom: "16px",
                   }}
                 >
                   {project.subtitle}
                 </p>
-              )}
-
-              {project.status && (
-                <div
-                  style={{
-                    display: "inline-flex",
-                    alignItems: "center",
-                    alignSelf: "flex-start",
-                    gap: "8px",
-                    padding: "6px 12px",
-                    marginBottom: "16px",
-                    borderRadius: "20px",
-                    border: "1px solid rgba(245, 158, 11, 0.35)",
-                    background: "rgba(245, 158, 11, 0.08)",
-                    color: "#f59e0b",
-                    fontSize: "0.75rem",
-                    fontWeight: 600,
-                  }}
-                >
-                  <span
-                    aria-hidden="true"
-                    style={{
-                      width: "7px",
-                      height: "7px",
-                      borderRadius: "50%",
-                      background: "#f59e0b",
-                    }}
-                  />
-                  {project.status}
-                </div>
               )}
 
               {project.image && (
@@ -292,25 +279,62 @@ function Projects() {
                 {project.description}
               </p>
 
-              {project.technologyLabel && (
-                <p
+              {project.highlights && (
+                <div
                   style={{
-                    fontSize: "0.75rem",
-                    fontWeight: 500,
-                    marginBottom: "8px",
+                    marginBottom: "20px",
                   }}
                 >
-                  {project.technologyLabel}
-                </p>
+                  <p
+                    style={{
+                      fontSize: "0.8rem",
+                      fontWeight: 600,
+                      marginBottom: "10px",
+                    }}
+                  >
+                    Engineering highlights
+                  </p>
+
+                  <ul
+                    style={{
+                      paddingLeft: "18px",
+                      fontSize: "0.85rem",
+                      lineHeight: 1.8,
+                    }}
+                  >
+                    {project.highlights.map(
+                      (highlight) => (
+                        <li key={highlight}>
+                          {highlight}
+                        </li>
+                      )
+                    )}
+                  </ul>
+                </div>
               )}
 
               <div className="project-technologies">
-                {project.technologies.map((technology) => (
-                  <span key={technology}>
-                    {technology}
-                  </span>
-                ))}
+                {project.technologies.map(
+                  (technology) => (
+                    <span key={technology}>
+                      {technology}
+                    </span>
+                  )
+                )}
               </div>
+
+              {project.note && (
+                <p
+                  style={{
+                    fontSize: "0.78rem",
+                    lineHeight: 1.6,
+                    marginBottom: "16px",
+                    opacity: 0.8,
+                  }}
+                >
+                  {project.note}
+                </p>
+              )}
 
               <div
                 style={{
@@ -327,7 +351,8 @@ function Projects() {
                     rel="noopener noreferrer"
                     className="project-link"
                   >
-                    {project.websiteLabel || "View Website"}
+                    {project.websiteLabel ||
+                      "View Website"}
                     <span>↗</span>
                   </a>
                 )}
@@ -351,4 +376,3 @@ function Projects() {
 }
 
 export default Projects;
-
