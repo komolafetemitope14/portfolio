@@ -1,6 +1,50 @@
 import { motion } from "motion/react";
 
 const projects = [
+
+  {
+    title: "Agentic AI Business Intelligence",
+    subtitle: "Secure AI-Powered Business Analytics and Agentic Workflows",
+    category: "AGENTIC AI · RAG · FULL STACK · AI ENGINEERING",
+    description:
+      "An end-to-end business intelligence platform that transforms business datasets into actionable insights through interactive dashboards, natural-language SQL generation, knowledge-grounded AI analysis and autonomous analytical workflows.",
+    highlights: [
+      "2,567 passing automated tests",
+      "Validated Text-to-SQL generation with DuckDB and SQLGlot",
+      "Retrieval-Augmented Generation with source citations",
+      "LangGraph and MCP analytical agent execution",
+      "Evidence-linked management reports",
+      "Auth0 authentication and dataset isolation",
+      "Docker deployment and automated CI/CD",
+      "AI evaluation and LangSmith observability",
+    ],
+    technologies: [
+      "Python",
+      "TypeScript",
+      "FastAPI",
+      "Next.js",
+      "Gemini",
+      "DuckDB",
+      "SQLGlot",
+      "RAG",
+      "Sentence Transformers",
+      "LlamaIndex",
+      "Qdrant",
+      "LangGraph",
+      "MCP",
+      "LangSmith",
+      "Auth0",
+      "Docker",
+      "GitHub Actions",
+    ],
+    image: "projects/agentic-bi/dashboard.png",
+    imageAlt: "Agentic AI Business Intelligence dashboard",
+    note:
+      "Validated in an authenticated local Docker environment using synthetic business data. Architecture, implementation details and evaluation results are documented in the GitHub repository.",
+    github:
+      "https://github.com/komolafetemitope14/Agentic-ai-business-intelligence",
+  },
+
   {
     title: "ConnectBridge",
     subtitle:
@@ -268,7 +312,7 @@ function Projects() {
                 >
                   <img
                     src={`${import.meta.env.BASE_URL}${project.image}`}
-                    alt={`${project.title} system architecture`}
+                    alt={project.imageAlt ?? `${project.title} system architecture`}
                     className="project-image"
                     loading="lazy"
                   />
