@@ -1,8 +1,8 @@
 const RESUME_VIEW_URL =
-  "https://drive.google.com/file/d/1VLZ_QDgYp64VKYfmJ4CkWIwgO0XyQen1/view?usp=sharing";
+  "https://drive.google.com/file/d/1yGbUkZdHriNz9OBeID60cuadeWdvWwW7/view?usp=sharing";
 
 const RESUME_DOWNLOAD_URL =
-  "https://drive.google.com/uc?export=download&id=1VLZ_QDgYp64VKYfmJ4CkWIwgO0XyQen1";
+  "https://drive.google.com/uc?export=download&id=1yGbUkZdHriNz9OBeID60cuadeWdvWwW7";
 
 function Resume() {
   return (
